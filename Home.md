@@ -1,5 +1,9 @@
 Welcome to the airs linked data wiki!
 
-Diagram of 0.0.6 example instances, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab_0.0.6.png)  to enlarge
+Diagram of 0.0.9 AIR Linked Open Vocabulary, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png)  to enlarge
 
-![](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab_0.0.6.png|https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab_0.0.6.png)
+![](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png|https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png)
+
+Diagram of 0.0.6 example instances, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/v0.0.6/docs/airs_vocab_0.0.6.png)  to enlarge
+
+![](https://raw.githubusercontent.com/airs-linked-data/lov/v0.0.6/docs/airs_vocab_0.0.6.png|https://raw.githubusercontent.com/airs-linked-data/lov/v0.0.6/docs/airs_vocab_0.0.6.png)
