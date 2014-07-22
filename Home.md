@@ -1,5 +1,7 @@
 Welcome to the airs linked data wiki!
 
+We're now [listed](http://lov.okfn.org/dataset/lov/details/vocabulary_airs.html) on the [Open Knowledge Foundation's Linked Open Vocabulary](http://lov.okfn.org/dataset/lov/index.html)!
+
 Diagram of 0.0.9 AIR Linked Open Vocabulary, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png)  to enlarge
 
 <a href="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png"><img src="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png" alt="Diagram of 0.0.9 AIR Linked Open Vocabulary"></a>
