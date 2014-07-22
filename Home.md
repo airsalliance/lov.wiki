@@ -2,7 +2,7 @@ Welcome to the airs linked data wiki!
 
 Diagram of 0.0.9 AIR Linked Open Vocabulary, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png)  to enlarge
 
-<a href="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png"><img href="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png"></a>
+<a href="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png"><img src="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocab.png" alt="Diagram of 0.0.9 AIR Linked Open Vocabulary"></a>
 
 Diagram of 0.0.6 example instances, [click here](https://raw.githubusercontent.com/airs-linked-data/lov/v0.0.6/docs/airs_vocab_0.0.6.png)  to enlarge
 
