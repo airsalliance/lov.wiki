@@ -1,4 +1,6 @@
-Welcome to the airs linked data wiki!
+Welcome to the Alliance of Information and Referral Systems (AIRS) Linked Open Vocabulary wiki!
+
+We have a definitions [Google Doc](https://docs.google.com/a/ejahn.net/document/d/19PcmoBfRuftBgS04fBK5kPN3U1LA0h-d8wwwqgmENiQ/edit#) we're working on.  Definitions from this doc will be pasted into the vocabulary with each version after 0.0.10.  Feel free to help us with those definitions, but be ready for a lot of peer review! :)
 
 We're now [listed](http://lov.okfn.org/dataset/lov/details/vocabulary_airs.html) on the [Open Knowledge Foundation's Linked Open Vocabulary](http://lov.okfn.org/dataset/lov/index.html)!
 
