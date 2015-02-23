@@ -6,4 +6,4 @@ We're now [listed](http://lov.okfn.org/dataset/lov/details/vocabulary_airs.html)
 
 Diagram of latest (v0.0.11) AIR Linked Open Vocabulary, [click here](https://github.com/airs-linked-data/lov/raw/master/doc/airs_vocabulary.png) to enlarge
 
-<a href="https://github.com/airs-linked-data/lov/blob/master/doc/airs_vocabulary.png"><img src="https://raw.githubusercontent.com/airs-linked-data/lov/master/docs/airs_vocabulary.png" alt="Diagram of latest (v0.0.11) AIRS Linked Open Vocabulary"></a>
+<a href="https://github.com/airs-linked-data/lov/blob/master/doc/airs_vocabulary.png"><img src="https://github.com/airs-linked-data/lov/blob/master/doc/airs_vocabulary.png?raw=true" alt="Diagram of latest (v0.0.11) AIRS Linked Open Vocabulary"></a>
