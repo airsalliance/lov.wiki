@@ -1,5 +1,7 @@
 Welcome to the Alliance of Information and Referral Systems (AIRS) Linked Open Vocabulary wiki!
 
+Here is a visualization of the vocabulary: http://www.visualdataweb.de/webvowl/#iri=https://raw.githubusercontent.com/airsalliance/lov/master/src/airs_vocabulary.ttl
+
 We have a definitions [Google Doc](https://docs.google.com/document/d/19PcmoBfRuftBgS04fBK5kPN3U1LA0h-d8wwwqgmENiQ/edit?usp=sharing) we're working on.
 
 We're now [listed](http://lov.okfn.org/dataset/lov/details/vocabulary_airs.html) on the [Open Knowledge Foundation's Linked Open Vocabulary](http://lov.okfn.org/dataset/lov/index.html)!
